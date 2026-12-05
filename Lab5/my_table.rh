@@ -1,0 +1,10 @@
+#pragma once
+
+#ifndef IDC_STATIC
+#define IDC_STATIC -1
+#endif
+
+#define IDD_TABLE_DIALOG    201
+#define IDC_LIST_OBJECTS    202
+#define IDC_BTN_DELETE      203
+#define IDC_BTN_CLOSE       204
